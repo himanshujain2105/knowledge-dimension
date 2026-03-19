@@ -1,0 +1,3 @@
+## 2026-03-19 - Prevent Redundant Screen Reader Announcements for Decorative Images
+**Learning:** When images are purely decorative, or when they are inside an anchor tag that already provides accessible context via a title or aria-label, they should have an empty `alt=''` attribute. Otherwise, screen readers will often read out the image URL or other unhelpful filename strings.
+**Action:** Always check the context of an image. If it's descriptive of its wrapper's action and that wrapper already announces itself correctly (e.g. `expr:title='data:messages.deleteComment'`), set `alt=''` to silence it.

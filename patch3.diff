@@ -1,0 +1,11 @@
+--- theme.xml
++++ theme.xml
+@@ -3608,7 +3608,7 @@
+   <b:if cond='data:post.author.aboutMe and data:view.isPost'>
+     <div class='author-profile'>
+       <b:if cond='data:post.author.authorPhoto.url'>
+-        <img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
++        <img alt='' class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+         <div class='author-about'>
+           <b:include data='post' name='aboutPostAuthor'/>
+         </div>

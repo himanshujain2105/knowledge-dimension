@@ -1,0 +1,3 @@
+## 2024-03-22 - Add alt attributes to decorative images
+**Learning:** Decorative images or images that are enclosed within links providing an explicit accessible name (via `expr:title` or similar attributes) need `alt=''` to avoid redundant screen reader announcements and improve accessibility in Blogger themes.
+**Action:** When inspecting or adding images (`<img>` tags) inside a Blogger theme's `theme.xml`, actively check if the image conveys information. If it's strictly decorative or accompanied by a textual equivalent in the parent element, assign `alt=''` to silence the image on screen readers.

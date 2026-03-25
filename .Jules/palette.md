@@ -1,0 +1,3 @@
+## 2024-05-24 - Add ARIA Labels to `<b:include>` tags
+**Learning:** In Blogger themes (`theme.xml`), `<b:include>` tags acting as buttons (e.g., with `button: true`) can accept `ariaLabel` values within their JSON-like `data` attribute dictionary (e.g., `data='{ button: true, ariaLabel: "Menu" }'`) to improve accessibility. The fallback for missing `data:messages.*` strings is to use simple, descriptive hardcoded strings instead of no label.
+**Action:** Always verify if buttons created by `<b:include>` have appropriate `ariaLabel` entries when `button: true` is set, and ensure accessibility best practices even for non-standard templating elements.

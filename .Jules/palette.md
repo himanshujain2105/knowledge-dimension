@@ -1,0 +1,3 @@
+## 2024-03-26 - Add ARIA Labels to Blogger Icon Buttons
+**Learning:** In Blogger themes (`theme.xml`), `<b:include>` tags acting as buttons (e.g., with `button: true`) can accept `ariaLabel` values within their JSON-like `data` attribute dictionary to improve accessibility. Quotes must be properly XML-encoded as `&quot;` (e.g., `ariaLabel: &quot;Menu&quot;`) to maintain XML validity, as the `data` attribute uses single quotes.
+**Action:** Always check icon-only `<b:include>` buttons in Blogger themes and add `ariaLabel: &quot;[Label]&quot;` to the `data` attribute if missing, falling back to hardcoded strings if `data:messages.*` variables are not defined.

@@ -1,0 +1,3 @@
+## 2024-05-24 - Blogger Icon Buttons Accessibility
+**Learning:** In Blogger themes (`theme.xml`), `<b:include>` tags acting as icon-only buttons (e.g., with `button: true`) can accept `ariaLabel` values within their JSON-like `data` attribute dictionary (e.g., `data='{ button: true, ariaLabel: &quot;Menu&quot;, iconClass: ... }'`) to improve accessibility. Also, prefer hardcoded accessible strings when relevant `data:messages.*` localizations (like `data:messages.menu`) do not exist.
+**Action:** When auditing Blogger themes for accessibility, check `<b:include>` tags with `button: true` to ensure they have an `ariaLabel` included in the data dictionary. Ensure to XML-encode quotes as `&quot;` inside the data attribute.

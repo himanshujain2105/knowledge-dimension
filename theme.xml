@@ -24,7 +24,7 @@
 
 <!-- Variable definitions -->
 
-<Variable name="keycolor" description="Main Color" type="color" default="#2196f3"  value="#2196f3"/>
+<Variable name="keycolor" description="Main Color" type="color" default="#1a237e"  value="#1a237e"/>
 <Variable name="startSide" description="Start side in blog language" type="automatic" default="left" hideEditor="true" />
 <Variable name="endSide" description="End side in blog language" type="automatic" default="right" hideEditor="true" />
 
@@ -63,19 +63,19 @@
 <Group description="Links">
   <Variable name="body.link.color" description="Link color"
       type="color"
-      default="#2196f3"  value="#2196f3"/>
+      default="#1a237e"  value="#1a237e"/>
   <Variable name="body.link.visited.color" description="Visited link color"
       type="color"
-      default="$(body.link.color)"  value="#2196f3"/>
+      default="$(body.link.color)"  value="#1a237e"/>
   <Variable name="body.link.hover.color" description="Link Hover Color"
       type="color"
-      default="$(body.link.color)"  value="#2196f3"/>
+      default="$(body.link.color)"  value="#1a237e"/>
 </Group>
 
 <Group description="Blog title" selector="div.widget.Header">
   <Variable name="blog.title.font" description="Font"
       type="font"
-      default="$(robotoBold45)"  value="bold 45px Roboto, sans-serif"/>
+      default="900 44px Playfair Display, serif"  value="900 44px Playfair Display, serif"/>
   <Variable name="blog.title.color" description="Color"
       type="color"
       default="#fff"  value="#ffffff"/>
@@ -2912,7 +2912,7 @@ margin-left:40px
           </div>
         </b:includable>
         <b:includable id='overflowButton'>
-          <a><data:messages.moreEllipsis/></a>
+          <a expr:aria-label='data:messages.more'><data:messages.moreEllipsis/></a>
         </b:includable>
       </b:defaultmarkup>
       <b:defaultmarkup type='Profile'>
@@ -2985,17 +2985,17 @@ margin-left:40px
                 <b:class cond='data:view.isSearch and data:view.search.query' name='search-focused'/>
 
                 <b:if cond='data:view.isSingleItem'>
-                  <a class='return_link' expr:href='data:blog.homepageUrl'>
+                  <a class='return_link' expr:aria-label='data:messages.home' expr:href='data:blog.homepageUrl'>
                     <b:include data='{ button: true, iconClass: &quot;back-button rtl-reversible-icon flat-icon-button ripple&quot; }' name='backArrowIcon'/>
                   </a>
                 <b:else/>
-                  <b:include data='{ button: true, iconClass: &quot;hamburger-menu flat-icon-button ripple&quot; }' name='menuIcon'/>
+                  <b:include data='{ button: true, ariaLabel: &quot;Menu&quot;, iconClass: &quot;hamburger-menu flat-icon-button ripple&quot; }' name='menuIcon'/>
                 </b:if>
 
                 <b:if cond='data:view.isLayoutMode or data:widgets any (w =&gt; w.sectionId == &quot;search_top&quot;)'>
                   <div class='search'>
                     <b:class cond='data:view.isSearch and data:view.search.query' name='focused'/>
-                    <button class='search-expand touch-icon-button' expr:aria-label='data:messages.search.escaped'>
+                    <button class='search-expand touch-icon-button' expr:aria-label='data:messages.searchThisBlog'>
                       <div class='flat-icon-button ripple'>
                         <b:include data='{ iconClass: &quot;search-expand-icon&quot; }' name='searchIcon'/>
                       </div>
@@ -3100,7 +3100,7 @@ margin-left:40px
           </div>
         </b:includable>
                         <b:includable id='overflowButton'>
-          <a><data:messages.moreEllipsis/></a>
+          <a expr:aria-label='data:messages.more'><data:messages.moreEllipsis/></a>
         </b:includable>
                         <b:includable id='overflowablePageList'>
   <div class='overflowable-container'>
@@ -3344,7 +3344,7 @@ margin-left:40px
 </b:includable>
                     <b:includable id='commentAuthorAvatar'>
   <div class='avatar-image-container'>
-    <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+    <img alt='' class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
   </div>
 </b:includable>
                     <b:includable id='commentDeleteIcon' var='comment'>
@@ -3355,7 +3355,7 @@ margin-left:40px
       </div>
     <b:else/>
       <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
-        <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+        <img alt='' src='https://resources.blogblog.com/img/icon_delete13.gif'/>
       </a>
     </b:if>
   </span>
@@ -3512,7 +3512,7 @@ margin-left:40px
   <div class='feed-links'>
   <data:messages.subscribeTo/>
   <b:loop values='data:links' var='f'>
-     <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
+     <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' rel='noopener noreferrer' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
   </b:loop>
   </div>
 </b:includable>
@@ -3608,7 +3608,7 @@ margin-left:40px
   <b:if cond='data:post.author.aboutMe and data:view.isPost'>
     <div class='author-profile'>
       <b:if cond='data:post.author.authorPhoto.url'>
-        <img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+        <img alt='' class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
         <div class='author-about'>
           <b:include data='post' name='aboutPostAuthor'/>
         </div>
@@ -3888,7 +3888,7 @@ margin-left:40px
     </div>
     <aside class='sidebar-container container sidebar-invisible' role='complementary'>
       <div class='navigation'>
-        <b:include data='{ button: true, iconClass: &quot;flat-icon-button ripple sidebar-back&quot; }' name='backArrowIcon'/>
+        <b:include data='{ button: true, ariaLabel: &quot;Close&quot;, iconClass: &quot;flat-icon-button ripple sidebar-back&quot; }' name='backArrowIcon'/>
       </div>
       <div class='sidebar_top_wrapper'>
         <b:class cond='data:widgets none w =&gt; w.sectionId == &quot;sidebar_top&quot;' name='no-items'/>

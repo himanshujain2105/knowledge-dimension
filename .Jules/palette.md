@@ -1,0 +1,3 @@
+## 2025-04-02 - Blogger Theme accessibility in `<b:include>` tags
+**Learning:** When standard localization variables like `data:messages.close` or `data:messages.menu` are unavailable, explicitly add the `ariaLabel` attribute to icon-only `<b:include>` tags functioning as buttons. The explicit text needs to be XML-encoded in the data dictionary (e.g., `ariaLabel: &quot;Menu&quot;`), maintaining XML validity for the whole string.
+**Action:** Always add XML-encoded explicitly stated `ariaLabel` values to icon-only `<b:include>` dictionary inputs where localization variables don't exist in Blogger themes.

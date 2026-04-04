@@ -1,0 +1,3 @@
+## 2025-04-04 - Adding ariaLabel to Blogger `<b:include>` tags
+**Learning:** In Blogger themes (theme.xml), icon-only buttons created with `<b:include>` tags (especially when `button: true` is set) can accept an `ariaLabel` property within their JSON-like `data` attribute dictionary (e.g., `data='{ button: true, ariaLabel: &quot;Menu&quot;, ... }'`). This makes the icon button accessible to screen readers.
+**Action:** When working on Blogger themes, check if icon-only `<b:include>` elements lack text labels and inject `ariaLabel` directly into their `data` configuration object. Ensure proper XML encoding of quotes (`&quot;`) around string values.

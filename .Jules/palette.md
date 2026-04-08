@@ -1,0 +1,3 @@
+## 2024-05-24 - Blogger Include Tag Accessibility
+**Learning:** In Blogger themes, `<b:include>` tags acting as buttons (e.g., with `button: true`) require the `ariaLabel` property within their JSON-like `data` attribute for screen reader accessibility. Because the `data` attribute uses single quotes, the internal quotes must be XML-encoded as `&quot;` to prevent breaking the layout (e.g., `data='{ button: true, ariaLabel: &quot;Menu&quot; }'`).
+**Action:** When adding ARIA labels to button inclusions in `theme.xml`, always add `ariaLabel` inside the `data` dictionary using `&quot;` for the value's quotes. When localization variables (e.g., `data:messages.*`) aren't available, fallback to a clear hardcoded string rather than attempting to apply an inaccurate variable.

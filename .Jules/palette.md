@@ -1,0 +1,3 @@
+## 2024-05-15 - Add ARIA labels to icon-only navigation buttons in Blogger Themes
+**Learning:** When adding `ariaLabel` attributes to `<b:include>` buttons in Blogger themes (`theme.xml`), localizations via `data:messages.*` are preferred. However, if checking (e.g., via `grep`) reveals that variables for common terms like `menu`, `close`, or `home` do not exist, it is better to provide explicit, hardcoded XML-encoded string values (e.g., `ariaLabel: &quot;Open Menu&quot;`) rather than leave the buttons inaccessible or apply incorrect variables.
+**Action:** Always verify the existence of `data:messages.*` variables before applying them. If a suitable one isn't found for critical accessibility labels, fallback to clear, hardcoded strings.

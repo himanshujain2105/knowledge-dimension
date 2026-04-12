@@ -1,0 +1,3 @@
+## 2024-06-25 - Fallback ARIA labels and empty alt attributes
+**Learning:** When adding accessibility attributes like ariaLabel in Blogger themes, prefer using data:messages.* variables. However, if no appropriate variable exists (e.g., for "Menu", "Home", or "Close menu"), it's better to use clear hardcoded strings than to apply inaccurate variables. Additionally, images inside links with titles (or decorative images like avatars) should have `alt=''` to prevent screen readers from announcing raw image filenames.
+**Action:** Use `grep` to check for relevant `data:messages.*` variables before using them, and fallback to hardcoded strings. Add `alt=''` to images that are purely decorative or redundant due to parent link `title` or `aria-label` attributes.

@@ -2986,10 +2986,10 @@ margin-left:40px
 
                 <b:if cond='data:view.isSingleItem'>
                   <a class='return_link' expr:href='data:blog.homepageUrl'>
-                    <b:include data='{ button: true, iconClass: &quot;back-button rtl-reversible-icon flat-icon-button ripple&quot; }' name='backArrowIcon'/>
+                    <b:include data='{ button: true, ariaLabel: &quot;Home&quot;, iconClass: &quot;back-button rtl-reversible-icon flat-icon-button ripple&quot; }' name='backArrowIcon'/>
                   </a>
                 <b:else/>
-                  <b:include data='{ button: true, iconClass: &quot;hamburger-menu flat-icon-button ripple&quot; }' name='menuIcon'/>
+                  <b:include data='{ button: true, ariaLabel: &quot;Menu&quot;, iconClass: &quot;hamburger-menu flat-icon-button ripple&quot; }' name='menuIcon'/>
                 </b:if>
 
                 <b:if cond='data:view.isLayoutMode or data:widgets any (w =&gt; w.sectionId == &quot;search_top&quot;)'>
@@ -3344,7 +3344,7 @@ margin-left:40px
 </b:includable>
                     <b:includable id='commentAuthorAvatar'>
   <div class='avatar-image-container'>
-    <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+    <img alt='' class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
   </div>
 </b:includable>
                     <b:includable id='commentDeleteIcon' var='comment'>
@@ -3355,7 +3355,7 @@ margin-left:40px
       </div>
     <b:else/>
       <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
-        <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+        <img alt='' src='https://resources.blogblog.com/img/icon_delete13.gif'/>
       </a>
     </b:if>
   </span>
@@ -3888,7 +3888,7 @@ margin-left:40px
     </div>
     <aside class='sidebar-container container sidebar-invisible' role='complementary'>
       <div class='navigation'>
-        <b:include data='{ button: true, iconClass: &quot;flat-icon-button ripple sidebar-back&quot; }' name='backArrowIcon'/>
+        <b:include data='{ button: true, ariaLabel: &quot;Close menu&quot;, iconClass: &quot;flat-icon-button ripple sidebar-back&quot; }' name='backArrowIcon'/>
       </div>
       <div class='sidebar_top_wrapper'>
         <b:class cond='data:widgets none w =&gt; w.sectionId == &quot;sidebar_top&quot;' name='no-items'/>

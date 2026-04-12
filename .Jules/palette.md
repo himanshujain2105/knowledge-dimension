@@ -1,0 +1,4 @@
+## 2024-04-12 - Educational Theme Customization
+**Learning:** For a Blogger educational theme, a Navy/Indigo primary color scheme (`#1a237e`) establishes an academic aesthetic, while using the 'Playfair Display' serif font for headings provides a classic, scholarly feel. When applying explicit string values to font `<Variable>` tags in `theme.xml` (e.g., `900 45px Playfair Display, serif`), you avoid undefined variable compilation errors compared to using keyword variables (like `$(playfairDisplayBlack44)`).
+
+**Action:** When customizing Blogger themes for educational or academic sites, explicitly set link and primary color variables to Navy/Indigo (`#1a237e`), and use literal strings for serif heading fonts (like 'Playfair Display') to ensure valid XML compilation and consistent aesthetics.

@@ -1,0 +1,3 @@
+## 2026-04-13 - Educational Theme Customization
+**Learning:** Educational themes benefit from specific color schemes (e.g., navy/indigo) to maintain an academic aesthetic, and replacing fonts requires explicit string values to avoid browser synthesis and variable reference errors.
+**Action:** When updating theme variables in Blogger theme.xml files, always use explicit numeric font weights and standard CSS font-family strings in the default and value attributes. Additionally, ensure primary theme colors like navy/indigo are thoroughly applied across all relevant linked and themed elements.

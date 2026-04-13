@@ -1,0 +1,3 @@
+## 2024-04-13 - Blogger XML b:include Accessibility
+**Learning:** In Blogger XML themes (like `theme.xml`), elements such as `<b:include>` tags acting as icon-only buttons (often with a `button: true` parameter) need ARIA labels just like standard HTML buttons. These can be added directly into the JSON-like `data` attribute dictionary (e.g., `ariaLabel: &quot;Menu&quot;`), using `&quot;` to maintain XML validity.
+**Action:** When reviewing Blogger themes for accessibility, specifically search for `<b:include>` tags that behave as buttons but lack descriptive context, and inject `ariaLabel` attributes into their `data` properties.

@@ -1,0 +1,3 @@
+## 2024-04-16 - Adding ARIA Labels to Blogger Theme Buttons
+**Learning:** Blogger themes' `b:include` icon-only buttons often lack localized `data:messages` equivalents for basic UI actions (like 'Home' or 'Menu'). Attempting to use generic or unrelated messages can result in confusing screen reader output.
+**Action:** When no exact match exists in `data:messages`, explicitly define hardcoded `ariaLabel` properties within the JSON-like data attribute dictionary (e.g., `ariaLabel: &quot;Menu&quot;`) to ensure screen reader accessibility, even if it lacks localization, rather than leaving the button unlabeled or mislabeled.

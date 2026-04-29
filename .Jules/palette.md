@@ -1,0 +1,3 @@
+## 2024-04-29 - Educational Site Theme Customization
+**Learning:** Customized the Blogger theme to have an Educational aesthetic by changing the primary keycolor to Navy/Indigo (#1a237e) and updating the main headings (blog title and post titles) to use the 'Playfair Display' serif font, which conveys an academic and formal tone. I injected the Playfair Display stylesheet directly into the head to ensure proper loading.
+**Action:** Replaced instances of #2196f3 with #1a237e, added Playfair Display link tag in head, and updated blog.title.font, posts.title.font, and posts.stream.title.font in theme.xml.

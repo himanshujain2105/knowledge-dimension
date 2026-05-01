@@ -1,0 +1,3 @@
+## 2024-05-15 - Educational Site Customization
+**Learning:** For an educational aesthetic, transitioning theme colors to a "Navy/Indigo" palette (#1a237e) and updating heading typography to "Playfair Display" reinforces an academic vibe. Ensuring Google Fonts are properly linked using exact matching numeric font weights guarantees proper rendering.
+**Action:** Modified theme.xml to link the Google Font in the `<head>` tag. Replaced the `keycolor` and associated link variables (`body.link.color`, `body.link.visited.color`, etc.) to the Navy color code. Also replaced heading variables (`blog.title.font`, `posts.title.font`, `posts.stream.title.font`) with explicit "Playfair Display, serif" font strings with weights.

@@ -1,0 +1,3 @@
+## 2024-05-02 - UI for Technical Students
+**Learning:** When styling Blogger themes for technical students, it is beneficial to update the main theme color to match the academic/technical aesthetic (e.g., deep Navy `#1a237e`) and provide custom CSS for `<pre>` and `<code>` blocks using a dark theme with a monospace font like `Roboto Mono`. Ensure Google Fonts `<link>` tags use properly XML-encoded ampersands (`&amp;`) to keep `theme.xml` valid.
+**Action:** Updated `keycolor` and link colors to `#1a237e`, added custom CSS for `pre, code` with `#282c34` background and `#abb2bf` text, and injected `<link href='https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&amp;display=swap' rel='stylesheet'/>` into `theme.xml`.

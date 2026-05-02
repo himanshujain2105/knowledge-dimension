@@ -3663,7 +3663,6 @@ margin-left:40px
     </h3>
   </b:if>
 </b:includable>
-                    <b:includable id='previousPageLink'><b:comment>Don&#39;t show</b:comment></b:includable>
                     <b:includable id='snippetedPostByline'>
           <b:include name='headerByline'/>
         </b:includable>

@@ -3505,9 +3505,6 @@ margin-left:40px
             <b:include name='super.defaultAdUnit'/>
           </b:with>
         </b:includable>
-                    <b:includable id='feedLinks'>
-          <b:comment>Don&#39;t show feed links.</b:comment>
-        </b:includable>
                     <b:includable id='feedLinksBody' var='links'>
   <div class='feed-links'>
   <data:messages.subscribeTo/>
@@ -3520,7 +3517,6 @@ margin-left:40px
           <b:include cond='data:view.isMultipleItems or data:widgets.Blog.first.headerByline.items.share' data='{ shareButtonClass: &quot;post-share-buttons-top&quot;, overridden: true }' name='maybeAddShareButtons'/>
           <b:include name='super.headerByline'/>
         </b:includable>
-                    <b:includable id='homePageLink'><b:comment>Don&#39;t show</b:comment></b:includable>
                     <b:includable id='iframeComments' var='post'>
   <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
 </b:includable>
@@ -3663,7 +3659,6 @@ margin-left:40px
     </h3>
   </b:if>
 </b:includable>
-                    <b:includable id='previousPageLink'><b:comment>Don&#39;t show</b:comment></b:includable>
                     <b:includable id='snippetedPostByline'>
           <b:include name='headerByline'/>
         </b:includable>
